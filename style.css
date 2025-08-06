@@ -1,0 +1,75 @@
+/* Estilos generales del body */
+body {
+  font-family: Arial, sans-serif; /* Fuente legible */
+  background-color: #121212; /* Fondo oscuro */
+  color: #fff; /* Texto blanco */
+  display: flex; /* Centra el contenedor */
+  justify-content: center;
+  padding-top: 50px; /* Espacio arriba */
+}
+
+/* Contenedor principal */
+.container {
+  background-color: #1e1e1e; /* Color del fondo del contenedor */
+  padding: 30px; /* Relleno interno */
+  border-radius: 10px; /* Bordes redondeados */
+  width: 400px; /* Ancho fijo */
+  box-shadow: 0 0 10px #000; /* Sombra externa */
+}
+
+/* Título */
+h1 {
+  text-align: center; /* Centra el texto */
+  margin-bottom: 20px; /* Espacio debajo */
+}
+
+/* Sección de entrada */
+.input-section {
+  display: flex; /* Elementos en línea */
+  gap: 10px; /* Separación entre input y botón */
+  margin-bottom: 20px; /* Espacio debajo */
+}
+
+/* Caja de texto */
+input[type="text"] {
+  flex: 1; /* Toma todo el espacio disponible */
+  padding: 10px; /* Relleno interno */
+  border-radius: 5px; /* Bordes redondeados */
+  border: none; /* Sin borde visible */
+}
+
+/* Botón Agregar */
+button {
+  padding: 10px 15px;
+  border: none;
+  background-color: #3498db; /* Azul */
+  color: white;
+  border-radius: 5px;
+  cursor: pointer; /* Cambia cursor al pasar por encima */
+}
+
+/* Estilo de cada tarea */
+li {
+  background: #2c2c2c;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  display: flex; /* Para alinear texto y botones */
+  justify-content: space-between; /* Separación entre contenido y botones */
+  align-items: center;
+}
+
+/* Botones de editar y borrar */
+.task-buttons button {
+  margin-left: 5px;
+  background-color: #e67e22;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.task-buttons button.delete {
+  background-color: #e74c3c; /* Rojo para borrar */
+}

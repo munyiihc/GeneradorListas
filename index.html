@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es"> <!-- Define el idioma de la página -->
+<head>
+  <meta charset="UTF-8"> <!-- Codificación de caracteres en UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Hace que sea responsive en móviles -->
+  <title>Lista de Tareas</title> <!-- Título que aparece en la pestaña -->
+  <link rel="stylesheet" href="style.css"> <!-- Enlaza el archivo CSS -->
+</head>
+<body>
+  <div class="container"> <!-- Contenedor principal -->
+    <h1>📝 Lista de Tareas</h1> <!-- Título visible de la app -->
+
+    <div class="input-section"> <!-- Sección para añadir tareas -->
+      <input type="text" id="taskInput" placeholder="Escribe una tarea..."> <!-- Campo para escribir tareas -->
+      <button onclick="addTask()">Agregar</button> <!-- Botón que llama a la función addTask() -->
+    </div>
+
+    <ul id="taskList"></ul> <!-- Lista donde se mostrarán las tareas -->
+  </div>
+
+  <script src="script.js"></script> <!-- Enlaza el archivo JS al final del body -->
+</body>
+</html>
